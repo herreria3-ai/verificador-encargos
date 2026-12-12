@@ -1,0 +1,6 @@
+[project]
+name = "verificador-encargos"
+version = "0.1.0"
+description = "Comprueba con datos reales lo que el superagente dice haber hecho"
+requires-python = ">=3.11"
+dependencies = []
